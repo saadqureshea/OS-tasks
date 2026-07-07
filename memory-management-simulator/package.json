@@ -1,0 +1,16 @@
+{
+  "name": "memory-management-simulator",
+  "version": "1.0.0",
+  "description": "A project to simulate memory management techniques (MFT and MVT) using React for the frontend and Node.js for the backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^4.17.1",
+    "cors": "^2.8.5"
+  },
+  "author": "",
+  "license": "ISC"
+}
